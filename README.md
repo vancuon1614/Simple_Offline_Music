@@ -34,18 +34,25 @@ Simple_Offline_Music App Flutter project.
 
 # Hình ảnh
 giao diện màn hình chính
+
 <img width="459" height="1026" alt="image" src="https://github.com/user-attachments/assets/a2eff45c-46af-40b7-8583-714fb6eb8454" />
 
 
+
 giao diện khi phát nhạc
+
 <img width="462" height="989" alt="image" src="https://github.com/user-attachments/assets/b4974a0f-42ef-4953-b4f4-8798a6ac2382" />
 
 
+
 giao diện tìm kiếm
+
 <img width="455" height="1010" alt="image" src="https://github.com/user-attachments/assets/ad82b74a-881b-4caa-b106-ab40729f183e" />
 
 
+
 giao diện thư viện
+
 <img width="454" height="992" alt="image" src="https://github.com/user-attachments/assets/a9411f4f-a2df-4ad6-b416-c2883a37d819" />
 
 
@@ -54,6 +61,7 @@ giao diện thư viện
 
 
 thêm bài hát vào danh mục
+
 <img width="438" height="1024" alt="image" src="https://github.com/user-attachments/assets/f14e19a3-8e72-49f1-a4e5-940a0f91aa83" />
 
 
